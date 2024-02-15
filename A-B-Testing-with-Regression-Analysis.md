@@ -44,4 +44,4 @@ The statistical analysis concluded with a p-value < 0.05, indicating a significa
 
 ## Reflections
 
-This case study not only highlighted the effectiveness of A/B testing in making data-driven decisions but also demonstrated the simplicity with which such tests can be implemented and analyzed, even with minimal infrastructure. The insights gained underscore the importance of continuous testing and optimization in product management to improve user experience and business outcomes.
+This case study not only highlighted the effectiveness of A/B testing in making data-driven decisions but also demonstrated the simplicity with which such tests can be implemented and analysed, even with minimal infrastructure. The insights gained underscore the importance of continuous testing and optimisation in product management to improve user experience and business outcomes.
