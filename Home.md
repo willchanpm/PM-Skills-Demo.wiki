@@ -27,7 +27,7 @@ This wiki outlines the various projects I'm currently working on, aimed at demon
 
 ## In Progress Projects
 
-### 8. Neural Networks from Scratch
+### 8. [Neural Networks from Scratch](https://github.com/theproductcoach/PM-Skills-Demo/wiki/Neural-Networks-from-Scratch)
 - **Summary:** Currently developing neural networks from the ground up to gain a deeper understanding of their architecture and functionality.
 
 ## Future Projects
