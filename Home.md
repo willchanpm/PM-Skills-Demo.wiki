@@ -7,7 +7,7 @@ This wiki outlines the various projects I'm currently working on, aimed at demon
 ### 1. [A/B Testing Case Study](https://github.com/theproductcoach/PM-Skills-Demo/wiki/A-B-Testing-with-Regression-Analysis)
 - **Summary:** Implemented an A/B test to evaluate the impact of two different web page designs on user engagement. Utilized regression analysis to interpret the results accurately.
 
-### 2. Implementation of a Simple Decision Tree ML Model
+### 2. [Implementation of a Simple Decision Tree ML Model] (https://github.com/theproductcoach/PM-Skills-Demo/wiki/Supervised-ML-Example)
 - **Summary:** Developed a decision tree model to classify data based on certain criteria, helping in decision-making processes.
 
 ### 3. Implementation of Linear Regression and Random Forest ML Models
