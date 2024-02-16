@@ -10,7 +10,7 @@ This wiki outlines the various projects I'm currently working on, aimed at demon
 ### 2. [Implementation of a Simple Decision Tree ML Model](https://github.com/theproductcoach/PM-Skills-Demo/wiki/Supervised-ML-Example)
 - **Summary:** Developed a decision tree model to classify data based on certain criteria, helping in decision-making processes.
 
-### 3. Implementation of Linear Regression and Random Forest ML Models
+### 3. [Implementation of Linear Regression and Random Forest ML Models](https://github.com/theproductcoach/PM-Skills-Demo/wiki/Implementation-of-Linear-Regression-and-Random-Forest-ML-Models)
 - **Summary:** Used linear regression to predict continuous outcomes and random forest for handling both classification and regression tasks, showcasing versatility in ML modeling.
 
 ### 4. Basics of AI ChatBots
