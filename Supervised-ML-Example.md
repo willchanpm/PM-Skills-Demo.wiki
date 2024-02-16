@@ -1,4 +1,4 @@
-# Supervised ML Implementation Example
+# Implementation of a Simple Decision Tree ML Model
 
 ## Introduction
 
